@@ -1,0 +1,100 @@
+body {
+    color: #fbfbfd;
+    padding-top: 70px;
+}
+
+header h1 {
+    color: #B20710;
+}
+
+header {
+    border-bottom: 1px solid #fbfbfd;
+    margin-bottom: 120px;
+}
+
+#cabecalho {
+    position: sticky;
+    top: 0;
+    left: 0;
+
+}
+
+
+
+.inicio div {
+    align-items: center;
+}
+
+.inicio div h3 {
+    width: 100%;
+    font-size: 40px;
+
+}
+
+.inicio div img {
+    border-radius: 10px;
+}
+
+.filmes {
+    margin-top: 120px;
+}
+
+.filmes header {
+    border-bottom: none;
+}
+
+.filmes h1 {
+    color: #B20710;
+    border-bottom: 1px solid #fbfbfd;
+}
+
+.card img {
+    border-radius: 10px;
+    width: 300px;
+    height: 400px;
+}
+
+.aviso h1 {
+    color: #B20710;
+    text-align: center;
+    margin-top: 120px;
+}
+
+footer .container {
+    text-align: center;
+    border-top: 1px solid #fbfbfd;
+    font-size: 24px;
+    margin-top: 24px;
+}
+
+/* Responsivade para celular */
+
+@media screen and (max-width:640px) {
+    .container {
+        max-width: 90%;
+    }
+
+    .filmes button,
+    .series button {
+        font-size: 15px;
+    }
+
+    header .nav-link {
+        background-color: #0D0D0D;
+        padding: 1px;
+    }
+
+}
+
+/* Responsivade para tablet */
+@media screen and (min-width: 641px) and (max-width:1023px) {
+
+    .container {
+        max-width: 90%;
+    }
+
+    header .nav-link {
+        background-color: #0D0D0D;
+
+    }
+}

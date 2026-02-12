@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta class="nav-link" charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bons.Filmes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+                <div class="container">
+
+                    <!-- Logo -->
+                    <a class="navbar-brand">Bons.Filmes</a>
+
+                    <!-- Botão Hamburguer (aparece no mobile) -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavbar"
+                        aria-controls="menuNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <!-- Itens do Menu -->
+                    <div class="collapse navbar-collapse" id="menuNavbar">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="#filmes">Filmes</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#series">Séries</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </nav>
+        </header>
+        <main>
+            <div class="container">
+                <section class="inicio">
+                    <div class="row">
+                        <div class="col-12 col-lg-6">
+                            <h3>
+                                Logo abaixo, você vai conhecer alguns filmes e series que você deveria assistir ainda
+                                hoje.
+                            </h3>
+                        </div>
+
+                        <div class="col-12 col-lg-6">
+                            <div class="carousel carousel-fade" data-bs-ride="carousel">
+                                <div class="carousel-inner">
+                                    <div data-bs-interval="3000" class="carousel-item active">
+                                        <img class="d-block w-100" src="img/slide01.jpg" alt="">
+                                    </div>
+                                    <div data-bs-interval="3000" class="carousel-item">
+                                        <img class="d-block w-100" src="img/slide02.avif" alt="">
+                                    </div>
+                                    <div data-bs-interval="3000" class="carousel-item">
+                                        <img class="d-block w-100" src="img/slide03.avif" alt="">
+                                    </div>
+                                    <div data-bs-interval="3000" class="carousel-item">
+                                        <img class="d-block w-100" src="img/slide04.avif" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                </section>
+            </div>
+            <div data-bs-spy="scroll" data-bs-target="#cabecalho">
+
+                <div class="container">
+                    <section class="filmes" id="filmes">
+                        <h1>Filmes</h2>
+                            <nav class="nav nav-pills">
+                                <button data-bs-toggle="tab" data-bs-target="#aba1" class="nav-link active"
+                                    type="button">Drama</button>
+                                <button data-bs-toggle="tab" data-bs-target="#aba2" class="nav-link"
+                                    type="button">Terror</button>
+                                <button data-bs-toggle="tab" data-bs-target="#aba3" class="nav-link" type="button">Foud
+                                    Footage</button>
+                            </nav>
+                            <div class="tab-content">
+                                <!-- Aba Drama -->
+                                <div class="tab-pane active" id="aba1">
+                                    <div class="row">
+                                        <div class="col-12 col-md-6 col-lg-4">
+                                            <article class="card">
+                                                <header class="card-header">
+                                                    Cidade dos Anjos
+                                                </header>
+                                                <img src="img/cidade_dos_anjos.webp" alt="">
+                                            </article>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-lg-4">
+                                            <article class="card">
+                                                <header class="card-header">
+                                                    Brilho Eterno
+                                                </header>
+                                                <img src="img/brilho_eterno.jpg" alt="">
+                                            </article>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-lg-4">
+                                            <article class="card">
+                                                <header class="card-header">
+                                                    Benjamin Button
+                                                </header>
+                                                <img src="img/benjamin.jpg" alt="">
+                                            </article>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--  -->
+                                <!-- Aba Terror -->
+                                <div class="tab-pane" id="aba2">
+                                    <div class="row">
+                                        <div class="col-12 col-md-6 col-lg-4">
+                                            <article class="card">
+                                                <header class="card-header">
+                                                    Hereditário
+                                                </header>
+                                                <img src="img/hereditario.jpg" alt="">
+                                            </article>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-lg-4">
+                                            <article class="card">
+                                                <header class="card-header">
+                                                    O Massacre da Serra Elétrica
+                                                </header>
+                                                <img src="img/massacre.jpg" alt="">
+                                            </article>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-lg-4">
+                                            <article class="card">
+                                                <header class="card-header">
+                                                    Olhos Famintos
+                                                </header>
+                                                <img src="img/olhos_famintos.webp" alt="">
+                                            </article>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--  -->
+                                <!-- Aba Foud Footage -->
+                                <div class="tab-pane" id="aba3">
+                                    <div class="row">
+                                        <div class="col-12 col-md-6 col-lg-4">
+                                            <article class="card">
+                                                <header class="card-header">
+                                                    Assim na terra como no Inferno
+                                                </header>
+                                                <img src="img/assim_na_terra.webp" alt="">
+                                            </article>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-lg-4">
+                                            <article class="card">
+                                                <header class="card-header">
+                                                    A bruxa de Blair
+                                                </header>
+                                                <img src="img/bruxa.webp" alt="">
+                                            </article>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-lg-4">
+                                            <article class="card">
+                                                <header class="card-header">
+                                                    Lake Mungo
+                                                </header>
+                                                <img src="img/lake.jpg" alt="">
+                                            </article>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--  -->
+                    </section>
+                </div>
+
+                <div class="container">
+                    <section class="filmes" id="series">
+                        <h1>Séries</h2>
+                            <nav class="nav nav-pills">
+                                <button data-bs-toggle="tab" data-bs-target="#aba1.1" class="nav-link active"
+                                    type="button">Drama</button>
+                                <button data-bs-toggle="tab" data-bs-target="#aba2.1" class="nav-link"
+                                    type="button">Suspense</button>
+                                <button data-bs-toggle="tab" data-bs-target="#aba3.1" class="nav-link"
+                                    type="button">Ficção</button>
+                            </nav>
+                            <div class="tab-content">
+                                <!-- Aba Drama -->
+                                <div class="tab-pane active" id="aba1.1">
+                                    <div class="row">
+                                        <div class="col-12 col-md-6 col-lg-4">
+                                            <article class="card">
+                                                <header class="card-header">
+                                                    O Bom Doutor
+                                                </header>
+                                                <img src="img/bom_doutor.webp" alt="">
+                                            </article>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-lg-4">
+                                            <article class="card">
+                                                <header class="card-header">
+                                                    Chernobyl
+                                                </header>
+                                                <img src="img/chernobyl.jpg" alt="">
+                                            </article>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-lg-4">
+                                            <article class="card">
+                                                <header class="card-header">
+                                                    Bates Motel
+                                                </header>
+                                                <img src="img/bates_motel.jpg" alt="">
+                                            </article>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--  -->
+                                <!-- Aba Suspense -->
+                                <div class="tab-pane" id="aba2.1">
+                                    <div class="row">
+                                        <div class="col-12 col-md-6 col-lg-4">
+                                            <article class="card">
+                                                <header class="card-header">
+                                                    A hora do Diabo
+                                                </header>
+                                                <img src="img/hora_do_diabo.webp" alt="">
+                                            </article>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-lg-4">
+                                            <article class="card">
+                                                <header class="card-header">
+                                                    Hannibal
+                                                </header>
+                                                <img src="img/hannibal.jpg" alt="">
+                                            </article>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-lg-4">
+                                            <article class="card">
+                                                <header class="card-header">
+                                                    Objetos Cortantes
+                                                </header>
+                                                <img src="img/objetos_cortantes.webp" alt="">
+                                            </article>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--  -->
+                                <!-- Aba Ficção -->
+                                <div class="tab-pane" id="aba3.1">
+                                    <div class="row">
+                                        <div class="col-12 col-md-6 col-lg-4">
+                                            <article class="card">
+                                                <header class="card-header">
+                                                    Black Mirror
+                                                </header>
+                                                <img src="img/black_mirror.jpg" alt="">
+                                            </article>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-lg-4">
+                                            <article class="card">
+                                                <header class="card-header">
+                                                    Dark
+                                                </header>
+                                                <img src="img/dark.jpg" alt="">
+                                            </article>
+                                        </div>
+                                        <div class="col-12 col-md-6 col-lg-4">
+                                            <article class="card">
+                                                <header class="card-header">
+                                                    Origem
+                                                </header>
+                                                <img src="img/origem.avif" alt="">
+                                            </article>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--  -->
+                    </section>
+                    <div class="row">
+                        <div class="aviso">
+                            <h1>Em breve iremos postar mais séries e filmes bons para você assistir.</h1>
+                        </div>
+                    </div>
+                </div>
+        </main>
+        <footer>
+            <div class="container">
+                <p>&copy; Todos os direitos reservados</p>
+            </div>
+        </footer>
+        <script src="lib/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
